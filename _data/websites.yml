@@ -48,3 +48,10 @@ items:
     link: https://www.xiangqi.com
     link_text: Open xiangqi.com
     tags: Xiangqi
+  - title: Play Abstract Games
+    subtitle: Abstract strategy games
+    description: |-
+      Play Abstract Games uses Fairy-Stockfish for game play against the computer in several abstract strategy games.
+    link: https://playabstractgames.com
+    link_text: Open playabstractgames.com
+    tags: Xiangqi,Shogi,Makruk,Janggi,Breakthrough,Ataxx
